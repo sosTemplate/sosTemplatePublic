@@ -1,5 +1,5 @@
 # sosTemplatePublic
-Puplic repository which hosts the releases only for Polarion sos template
+Puplic repository which hosts final releases for Polarion sos template
 
 **Contact:** timothy.stroebele@siemens.com
 
