@@ -1,5 +1,6 @@
 # sosTemplatePublic
 Puplic repository which hosts final releases for Polarion SOS Template
+This repository is a read-only release mirror. Development happens elsewhere; issues and PRs are not accepted.
 
 **Contact:** timothy.stroebele@siemens.com
 
